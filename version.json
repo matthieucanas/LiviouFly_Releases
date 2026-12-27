@@ -1,6 +1,6 @@
 {
-  "version": "0.5.0",
-  "notes": "Des pages courtes, rangées en onglets. Nouveau Dossier : cartes VAC de n'importe quel terrain, tes papiers, plan de vol et log PDF. Réglages refaits, avec À propos. L'avion est au même endroit. Fond de carte refait. NOTAM : si SOFIA refuse, la vraie raison s'affiche.",
+  "version": "0.5.1",
+  "notes": "VAC et papiers en plein écran : pince pour zoomer, touche pour cacher les barres. Longueurs de piste lues dans la VAC. Carte avec les espaces aux couleurs de la carte OACI. Nouvel AÉROWEB ouvert dans l'appli, cartes météo gardées avec la nav. Relief plus patient. Nouveau logo.",
   "android": "LiviouFly.apk",
   "windows": null
 }

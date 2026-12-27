@@ -1,6 +1,6 @@
 {
-  "version": "0.4.2",
-  "notes": "Journal d'erreurs, nouvelle barre d'outils, photo de profil et mises à jour depuis l'appli.",
+  "version": "0.5.0",
+  "notes": "Des pages courtes, rangées en onglets. Nouveau Dossier : cartes VAC de n'importe quel terrain, tes papiers, plan de vol et log PDF. Réglages refaits, avec À propos. L'avion est au même endroit. Fond de carte refait. NOTAM : si SOFIA refuse, la vraie raison s'affiche.",
   "android": "LiviouFly.apk",
   "windows": null
 }

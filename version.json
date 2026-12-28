@@ -1,6 +1,6 @@
 {
-  "version": "0.7.1",
-  "notes": "Enveloppe de centrage toujours visible avec sa feuille de calcul, liste des SUP AIP réparée, NOTAM redemandés tout seuls si la connexion est coupée.",
+  "version": "0.7.2",
+  "notes": "Plusieurs dégagements, chacun avec sa VAC à lire. Cartes VAC : date de modification affichée et contrôle chaque jour auprès du SIA.",
   "android": "LiviouFly.apk",
   "windows": null
 }

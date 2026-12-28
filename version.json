@@ -1,6 +1,6 @@
 {
-  "version": "0.7.0",
-  "notes": "Carte à déplacer au doigt, espaces cliquables avec leur SUP AIP, accueil guidé étape par étape, nouvelles couleurs, mise à jour en un toucher.",
+  "version": "0.7.1",
+  "notes": "Enveloppe de centrage toujours visible avec sa feuille de calcul, liste des SUP AIP réparée, NOTAM redemandés tout seuls si la connexion est coupée.",
   "android": "LiviouFly.apk",
   "windows": null
 }

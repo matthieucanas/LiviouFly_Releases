@@ -1,6 +1,6 @@
 {
-  "version": "0.6.0",
-  "notes": "Impression du dossier de vol complet : log, NOTAM, cartes météo, VAC. Nouvel onglet Outils : calculs de navigation avec leur formule et une explication. L'avion est rangé dans les Réglages. VAC en plein écran, longueurs de piste lues dans la VAC, carte aux couleurs OACI, nouveau logo.",
+  "version": "0.7.0",
+  "notes": "Carte à déplacer au doigt, espaces cliquables avec leur SUP AIP, accueil guidé étape par étape, nouvelles couleurs, mise à jour en un toucher.",
   "android": "LiviouFly.apk",
   "windows": null
 }

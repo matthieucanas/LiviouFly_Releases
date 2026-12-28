@@ -1,6 +1,6 @@
 {
-  "version": "0.5.1",
-  "notes": "VAC et papiers en plein écran : pince pour zoomer, touche pour cacher les barres. Longueurs de piste lues dans la VAC. Carte avec les espaces aux couleurs de la carte OACI. Nouvel AÉROWEB ouvert dans l'appli, cartes météo gardées avec la nav. Relief plus patient. Nouveau logo.",
+  "version": "0.6.0",
+  "notes": "Impression du dossier de vol complet : log, NOTAM, cartes météo, VAC. Nouvel onglet Outils : calculs de navigation avec leur formule et une explication. L'avion est rangé dans les Réglages. VAC en plein écran, longueurs de piste lues dans la VAC, carte aux couleurs OACI, nouveau logo.",
   "android": "LiviouFly.apk",
   "windows": null
 }
